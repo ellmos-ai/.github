@@ -1,309 +1,51 @@
-# ellmos-ai
+# ellmos-ai (Redirect Tunnel)
 
-Canonical organization: https://github.com/ellmos-ai
+Canonical redirect profile: https://github.com/ellmos-ai
 Organization profile repository: https://github.com/ellmos-ai/.github
 
-ellmos-ai builds local-first infrastructure for LLM operating systems, agent memory, model routing, multi-agent coordination and Model Context Protocol servers.
-The ecosystem is centered on Python 3.10+, SQLite and MIT-licensed tools with zero or minimal external dependencies.
-Public repository coverage: updated 2026-11-04 to include VisionFlow, clearance-skill, doc-keeper, ellmos-homecontrol, ellmos-robotics, ellmos-sensation, ellmos-talk, and ellmos-tray; companion-for-agy transferred to dev-bricks per D-20261030-011. Live count verified via gh repo list on 2026-11-04: 82 active public repos, 2 archived (84 total).
+Affiliation notice: Independent open-source/research organization — not affiliated with Elmos Semiconductor SE.
 
-## Primary entry points
+## Migration Status (Checked: 2026-12-08)
 
-- Interactive ecosystem maps: https://ellmos-ai.github.io
-  Module circuit map (functional areas + public modules), public skill library and stack composer; static self-contained pages, no tracking.
-- BACH: https://github.com/ellmos-ai/bach
-  Full personal LLM operating system with GUI, memory, tools, skills and agents.
-- Rinnsal: https://github.com/ellmos-ai/rinnsal
-  Lightweight zero-dependency LLM infrastructure for memory, tasks, connectors, chains and i18n.
-- open-ocean: https://github.com/ellmos-ai/open-ocean
-  Free community full system of the ellmos ecosystem.
-- ellmos: https://github.com/ellmos-ai/ellmos
-  Family-level text-based operating-system documentation and infrastructure context.
+Public repositories previously developed under `ellmos-ai` consolidated on 2026-12-06 into two public organizations:
 
-## Memory pillar (.MEMORY)
+- open201miles: https://github.com/open201miles
+  Home of the mile201 personal LLM assistance ecosystem (bundles, 201miles-adaptive-installer, 201miles-resources, 201miles-universal-gui, memory pillar, agent orchestration, skills, MCP servers, and interactive maps at https://open201miles.github.io).
+- 13upto200: https://github.com/13upto200
+  Home of standalone local-first desktop, document, file, mail, and developer tools.
 
-ellmos memory is a family of three modules, importable as a dependency by any OS layer instead of each one rebuilding its own memory/task system:
+`ellmos-ai` remains open as a redirect tunnel so existing GitHub web URLs and Git remotes continue forwarding automatically.
 
-- usmc: https://github.com/ellmos-ai/usmc
-  Curated session/core memory; the facade and entry point of the memory system (push model).
-- gardener: https://github.com/ellmos-ai/gardener
-  Memory supplier: organic absorb/decay plus a federated cross-source FTS5 index via observe() that cites back to source (pull model). Two equally current roles: a memory module when composed into the .MEMORY pillar, and a minimal, searchable LLM-native OS core with a single SQLite table when run standalone.
-- task-master: https://github.com/ellmos-ai/task-master
-  Standalone SQLite task module, kept separate from knowledge memory. Zero dependencies.
+## Public Transition & Archive Index in ellmos-ai (2026-12-08)
 
-## MCP servers
+Live count verified via `gh repo list ellmos-ai --visibility public` on 2026-12-08: 14 active and 2 archived public repositories (16 total).
 
-- CodeCommander: https://github.com/ellmos-ai/ellmos-codecommander-mcp
-  Code analysis, refactoring, JSON repair, encoding repair, format conversion and diff tooling.
-- FileCommander: https://github.com/ellmos-ai/ellmos-filecommander-mcp
-  Local file management, process sessions, async search, OCR, archives and safe delete tooling.
-- Clatcher: https://github.com/ellmos-ai/ellmos-clatcher-mcp
-  Utility server for file repair, format conversion, duplicate detection and batch operations.
-- n8n Manager: https://github.com/ellmos-ai/n8n-manager-mcp
-  MCP access to n8n workflow automation.
-- ControlCenter: https://github.com/ellmos-ai/ellmos-controlcenter-mcp
-  MCP profile dashboard, capability bundles and policy audits.
-- Homebase: https://github.com/ellmos-ai/ellmos-homebase-mcp
-  Local LLM memory, knowledge, persistent state, routing, tests and orchestration tools.
-- ServerCommander: https://github.com/ellmos-ai/ellmos-servercommander-mcp
-  Server operations via MCP: HTTP health checks, access-log analysis, deployment dry-runs and mail status.
-- Blender Use: https://github.com/ellmos-ai/ellmos-blender-use-mcp
-  Headless Blender asset QA: background script runs and FBX reimport verification. No add-on, no TCP port.
-- Open Compute: https://github.com/ellmos-ai/open-compute-mcp
-  npm launcher for the open-compute MCP server: model-agnostic computer-use (screen capture, safety-gated actions, Windows UIA) over MCP.
+### Active public transition & tunnel repositories (14)
+- .github: https://github.com/ellmos-ai/.github — Tunnel organization profile, community health files, and this llms.txt.
+- ellmos-ai.github.io: https://github.com/ellmos-ai/ellmos-ai.github.io — Legacy GitHub Pages redirect site forwarding to https://open201miles.github.io.
+- bach: https://github.com/ellmos-ai/bach — Legacy assistant core; joins open201miles last as mile200.
+- rinnsal: https://github.com/ellmos-ai/rinnsal — Lightweight zero-dependency LLM infrastructure.
+- cowork-protocol: https://github.com/ellmos-ai/cowork-protocol — Standardized co-working protocol and Pages demo.
+- FolderHome: https://github.com/ellmos-ai/FolderHome — Folder-centric workspace environment (pending transfer to 13upto200).
+- NemoFold: https://github.com/ellmos-ai/NemoFold — Evidence-first document & folding workspace (pending transfer to 13upto200).
+- VisionFlow: https://github.com/ellmos-ai/VisionFlow — Reusable OpenCV 5 vision workflows (pending transfer to 13upto200).
+- clearance-skill: https://github.com/ellmos-ai/clearance-skill — Jira access-authorization MCP skill (pending transfer to 13upto200).
+- sentinel-fleet: https://github.com/ellmos-ai/sentinel-fleet — Fleet governance and runtime monitoring (pending transfer to 13upto200).
+- hungrycall: https://github.com/ellmos-ai/hungrycall — Sequential telephone calling cascade prototype (pending transfer to 13upto200).
+- researchcall: https://github.com/ellmos-ai/researchcall — Standardized telephone survey runner prototype (pending transfer to 13upto200).
+- ringedingeding: https://github.com/ellmos-ai/ringedingeding — Multi-recipient telephone response aggregator (pending transfer to 13upto200).
+- roshambo-starmap: https://github.com/ellmos-ai/roshambo-starmap — Replayable field record with GitHub Pages demo.
 
-## Reusable modules
+### Archived public repositories (2)
+- recludos-legacy: https://github.com/ellmos-ai/recludos-legacy — Archived predecessor to BACH.
+- roshambo: https://github.com/ellmos-ai/roshambo — Archived CockroachDB x AWS Hackathon entry.
 
-- clutch: https://github.com/ellmos-ai/clutch
-  Provider-neutral model routing with auto-learning and budget zones.
-- connectors: https://github.com/ellmos-ai/connectors
-  Portable messaging connectors for AI agents: Telegram, Discord, Signal, WhatsApp, Home Assistant and Webhook; framework-decoupled via SecretAdapter.
-- MarbleRun: https://github.com/ellmos-ai/marblerun
-  Autonomous multi-round agent chains for Claude Code.
-- swarm-ai: https://github.com/ellmos-ai/swarm_ai
-  Parallel LLM coordination patterns including stigmergy, consensus and specialist workflows.
-- n8n Workflow Manager: https://github.com/ellmos-ai/n8n-workflow-manager
-  Local-first GUI, REST API and CLI for n8n workflow creation, viewing and sync.
-- ellmos-stack: https://github.com/ellmos-ai/ellmos-stack
-  Self-hosted AI research and knowledge stack with Ollama, n8n, Rinnsal and KnowledgeDigest.
-- skills: https://github.com/ellmos-ai/skills
-  Reusable agent skill library for development, research, education and infrastructure.
-- build-your-users-mind: https://github.com/ellmos-ai/build-your-users-mind
-  Recipe for any AI agent to build a self-improving theory-of-mind model of its user from interaction logs.
-- open-compute: https://github.com/ellmos-ai/open-compute
-  Model-agnostic computer-use core for Claude, OpenAI CUA and mock backends with normalized coordinates, canonical actions and a central safety gate.
-- project-docs-template: https://github.com/ellmos-ai/project-docs-template
-  Agent-ready project documentation template with START/STATE/TODO/DONE, workflows, lightweight tooling and LLM-friendly project memory.
-- anonymizer: https://github.com/ellmos-ai/anonymizer
-  Local-first pseudonymization of documents: fail-closed NER, authenticated key encryption, all-or-nothing publication contract.
-- report-forge: https://github.com/ellmos-ai/report-forge
-  Domain-neutral core for anonymizable report pipelines: extract sources, build a schema-bound LLM prompt, fill a Word template.
-- web-scraper: https://github.com/ellmos-ai/web-scraper
-  Standalone web scraper extracted from BACH: get/links/forms/headers/extract/screenshot, Python stdlib core with optional extras and an SSRF guard.
-- coma: https://github.com/ellmos-ai/coma
-  COMAS (COMmunication for Autonomous Subagents): agent lifecycle layer (spawn, file protocol, status polling). Zero dependencies, standard library only.
-- companion-for-agy: https://github.com/dev-bricks/companion-for-agy
-  Canonical PTY-based wrapper that captures agy (Gemini CLI) responses via ANSI color extraction for Claude Code, Codex, and CI pipelines (transferred from ellmos-ai to dev-bricks per D-20261030-011).
-- clearance-skill: https://github.com/ellmos-ai/clearance-skill
-  clearance-skill MCP tool and app-specific data handling notice for Jira agents.
-- pasta-press: https://github.com/ellmos-ai/pasta-press
-  Local AI text press for Ollama: chunk-based style refinement, translation and cleanup of unintended AI-typical markers with lossless structure — paired with honest AI disclosure.
-- memoryhooker: https://github.com/ellmos-ai/memoryhooker
-  Connects local memory sources to coding-agent lifecycle hooks (no network).
-- roshambo: https://github.com/ellmos-ai/roshambo
-  Multi-agent coordinator: serializable leases + outcome memory on CockroachDB for agents that do not know about each other.
-- roshambo-starmap: https://github.com/ellmos-ai/roshambo-starmap
-  Shared sky/map companion to roshambo.
-- sqlite-transit-sync: https://github.com/ellmos-ai/sqlite-transit-sync
-  Local-first SQLite synchronization through verified snapshots and configurable row-level merge policies. Zero dependencies, Python 3.10+.
-- system-gap-master: https://github.com/ellmos-ai/system-gap-master
-  Serverless sync yard for multi-machine, multi-agent AI setups (slot rule, gated daily ritual, bootstrap runbook).
-- ticket-master: https://github.com/ellmos-ai/ticket-master
-- system-auditor: https://github.com/ellmos-ai/system-auditor
-- compare-race: https://github.com/ellmos-ai/compare-race
-- prompt-listener: https://github.com/ellmos-ai/prompt-listener
-  Cross-platform multi-provider ticket router and triage console for CLI coding agents: files structured tickets, scores them, and routes to Claude Code, Codex and Gemini.
-- lock-master: https://github.com/ellmos-ai/lock-master
-  Portable zero-dependency multi-agent file-lock system: exclusive and team locks (LOCK*.txt) with scopes, expiry, stale cleanup and cloud-sync support.
-- policy-registry: https://github.com/ellmos-ai/policy-registry
-  Local-first registry for policies, rules, and governance decisions with metadata pointers to canonical sources.
-- hook-master: https://github.com/ellmos-ai/hook-master
-  Local-first pointer registry and materialization for agent hooks (sibling to policy-registry).
-- source-resolver: https://github.com/ellmos-ai/source-resolver
-  Role-based, staged source resolution ladder for skills (user config, own module, discovery proposal, foreign provider, dialogue) instead of hard-wiring information sources.
-- grounding-seed: https://github.com/ellmos-ai/grounding-seed
-  Standalone-bootstrap template for isolated modules/skills/repos: self-knowledge, search, self-provisioning, migration on find; delegates to source-resolver when importable.
-- decision-clicker: https://github.com/ellmos-ai/decision-clicker
-  Local-first library, CLI and web UI for file-based decision chains with audit trails and guarded undo.
-- session-checkpoint: https://github.com/ellmos-ai/session-checkpoint
-  Local, application-neutral session checkpoint storage with integrity checks: snapshot a run and resume it later.
-- prompt-evidence-collector: https://github.com/ellmos-ai/prompt-evidence-collector
-  Audit-ready capture of LLM interactions with a cryptographic, hash-only prompt evidence store.
-- ellmos-unified-gui: https://github.com/ellmos-ai/ellmos-unified-gui
-  Unified desktop surface that brings the ellmos modules together in one local GUI.
-- system-explorer: https://github.com/ellmos-ai/system-explorer
-  Evidence-based topology mapping, capability bounds, and communication edge discovery for modular agent and software systems.
-- ellmos-scheduler: https://github.com/ellmos-ai/ellmos-scheduler
-  Standalone local-first task scheduler and run recorder for modular ellmos stacks and autonomous LLM agent execution loops.
-- ellmos-voice-io: https://github.com/ellmos-ai/ellmos-voice-io
-  Local, LLM-neutral STT, TTS and wake-word pipeline for ellmos and standalone agents.
-- ellmos-homecontrol: https://github.com/ellmos-ai/ellmos-homecontrol
-  Local-first SmartHome and household appliance control bridge for BACH and Open Ocean.
-- ellmos-robotics: https://github.com/ellmos-ai/ellmos-robotics
-  Canonical MCP robotics standard (driver adapters, safety envelope) for LLM interaction with physical actuators.
-- ellmos-sensation: https://github.com/ellmos-ai/ellmos-sensation
-  Permission-governed device sensory perception (camera, ambient audio, sound synthesis) and presence gate for BACH and Open Ocean.
-- ellmos-talk: https://github.com/ellmos-ai/ellmos-talk
-  Dual-Loop (Reflex + Cortex) live conversation and visualization engine for BACH and Open Ocean.
-- bundles: https://github.com/ellmos-ai/bundles
-  Recipe layer of the ellmos ecosystem: bundle manifests, catalogs, and composition knowledge.
-- llm-note: https://github.com/doc-bricks/llm-note
-  Related doc-bricks module extracted from BACH patterns: local-first notes and notebook inboxes for LLM agents with SQLite, plain-text notebooks, CLI/Python API, six locales and a standalone skill.
-- knowledgedigest: https://github.com/file-bricks/knowledgedigest
-  Related file-bricks module: local-first knowledge base with LLM preprocessing to ingest, structure and query documents without cloud dependencies; core module of ellmos-stack.
+## Sister Organizations
+- open201miles: https://github.com/open201miles
+- 13upto200: https://github.com/13upto200
+- research-line: https://github.com/research-line
+- entertain-and-more: https://github.com/entertain-and-more
+- um-bruch: https://github.com/um-bruch
+- lukisch: https://github.com/lukisch
 
-## Stacks
-
-This section lists a stack catalog, a research stack, and a separate Git fetch blueprint; each project documents its own manifest format and setup.
-
-- stacks: https://github.com/ellmos-ai/stacks
-  Stack catalog and documented shared schema.
-- ellmos-stack: https://github.com/ellmos-ai/ellmos-stack
-  Self-hosted local-first AI research stack: Ollama, n8n, Rinnsal memory, KnowledgeDigest (file-bricks) search, and Docker Compose automation.
-- agent-ops-stack: https://github.com/ellmos-ai/agent-ops-stack
-  Manifest-based Git fetch blueprint: clones the repositories listed in `agent-ops.manifest.json` and reports their declared wiring labels. Follow each module's own setup instructions.
-
-## Domain tools
-
-- law-checker: https://github.com/ellmos-ai/rechtsabteilung
-  Source-grounded AI first-look legal assessments for German law (Erstorientierung, not a substitute for a lawyer): statute registry, embodiment agents, web-verified case law.
-- steuer-assistent: https://github.com/ellmos-ai/steuer-assistent
-  Offline-first local worksheet for German employee income-related expenses (Werbungskosten): guided collection, plausibility checks, no cloud upload.
-- worksheet-generator: https://github.com/ellmos-ai/worksheet-generator
-  Generates structured worksheets for pedagogical and therapeutic professionals from a local LLM agent - either from an ICF-aware support goal or from subject, grade and topic - rendered to Markdown, HTML or DOCX.
-- doc-services: https://github.com/ellmos-ai/doc-services
-  Document extraction to text/Markdown with a learning backend preference and honest fallback, AGPL-free OCR, and content-based privacy screening before handoff to third parties.
-- accounts-core: https://github.com/ellmos-ai/accounts-core
-  Neutral domain core for the account and bank-balance domain: bank account CRUD, CAMT balance import, and a privacy-safe read-only transit projection with strict IBAN masking.
-
-## Media and content workflows
-
-- ai-media-editor: https://github.com/ellmos-ai/ai-media-editor
-  Local AI media-editing orchestrator for video, audio and podcasts with faster-whisper or WhisperX transcription, Scribe-compatible transcript JSON, video-use cuts, Hyperframes motion graphics and agent-guided edits.
-- clip-storyboard-director: https://github.com/ellmos-ai/clip-storyboard-director
-  Local-first AI storyboard director and scene continuity orchestrator bridging video generation, CDP, and multitrack audio.
-- VisionFlow: https://github.com/ellmos-ai/VisionFlow
-  Configurable OpenCV 5 image, video, and camera vision workflows with evidence clips, bounded follow-up observation, and human review.
-- workflowhooker: https://github.com/ellmos-ai/WORKFLOWHOOKER
-  Git hook and webhook event trigger automation engine.
-
-## Agents
-
-Telephone agents built on CALL-E (https://github.com/CALLE-AI/call-e-integrations). Each takes a spoken task off a person's hands and reports what actually happened, including nonresponse.
-
-Agent roles also ship inside modules: ticket-master (TICKET-MASTER router/triage agent), task-master (TASKSOLVER/TASKWRITER/MAINTAINER roles), build-your-users-mind (decision avatar), law-checker (statute embodiment agents plus first-look assessment agent), ai-media-editor (agent-driven creative editing). Agents shipped as skills in the skills library: research-agent (PubMed/arXiv research pipeline, from BACH's ResearchAgent) and dev-soft-agent (automated software-development pipeline), both under https://github.com/ellmos-ai/skills. Agent infrastructure (coordination, orchestration, lifecycle): swarm-ai, roshambo, MarbleRun, coma.
-
-- hungrycall: https://github.com/ellmos-ai/hungrycall
-  Sequential call cascade for food delivery, table reservations and pickup: ranks candidates against the user's boundaries, calls them one after another and exits early on the first success. Ships the generalized calling cascade pattern separately from the food use case.
-- ringedingeding: https://github.com/ellmos-ai/ringedingeding
-  Multi-recipient response aggregator: asks one question to several people in your own circle and merges the replies into a single result — intersected availability for a date, or the leading tendency with countervoices and reasons. Never turns dissent into a false consensus.
-- researchcall: https://github.com/ellmos-ai/researchcall
-  Standardized telephone survey runner with methodological honesty: eight gated stations from research question to reporting, randomized sampling and time windows, one call per person by default, and nonresponse reported without collapsing distinct outcomes. Fully local dry run by default.
-
-## Competition entries
-
-Projects built for public hackathons and competitions. Listed as entries; no placement claimed.
-
-- hungrycall, ringedingeding, researchcall: CALL-E "Your Code Is Calling" (Devpost, 2026)
-  Three telephone agents on the CALL-E platform; see Agents above.
-- roshambo: https://github.com/ellmos-ai/roshambo — CockroachDB x AWS Hackathon (2026-07)
-  Multi-agent coordinator: serializable leases and outcome memory on CockroachDB, with an MCP interface.
-- roshambo-starmap: https://github.com/ellmos-ai/roshambo-starmap — CockroachDB x AWS Hackathon (2026-07)
-  Evidence artefact of the accompanying multi-vendor swarm run: a replayable field record of 27 agents coordinating through roshambo across two machines.
-- cowork-protocol: https://github.com/ellmos-ai/cowork-protocol
-  Standardized protocol for agent-agent and human-agent co-working sessions.
-- FolderHome: https://github.com/ellmos-ai/FolderHome — Agents for Humans Hackathon
-  Folder-centric workspace environment for humans and agents.
-- NemoFold: https://github.com/ellmos-ai/NemoFold
-  Biomolecular folding and structure prediction pipeline.
-- sentinel-fleet: https://github.com/ellmos-ai/sentinel-fleet — All Things Agentic Hackathon
-  Fleet governance, guardrails and runtime health monitoring for agentic deployments.
-- build-your-users-mind: https://github.com/ellmos-ai/build-your-users-mind — agent recipe entry
-  Recipe for any AI agent to build a self-improving theory-of-mind model of its user from interaction logs.
-- bach: https://github.com/ellmos-ai/bach — agent OS entry
-  The full local-first LLM operating system: memory, handlers, skills, agents and GUI.
-
-## Organization and maintenance
-
-- .github: https://github.com/ellmos-ai/.github
-  Organization profile, shared community health files and this llms.txt context file.
-- ellmos-ai.github.io: https://github.com/ellmos-ai/ellmos-ai.github.io
-  Source repository for interactive ecosystem maps, public skill library and stack composer.
-- ellmos-tests: https://github.com/ellmos-ai/ellmos-tests
-  B/O/E evaluation framework for SKILL.md-based LLM operating systems and agent hubs.
-- clirec: https://github.com/ellmos-ai/clirec
-  Human-readable GUI demonstration recordings for CLI and agent workflows.
-- ellmos-system-gui: https://github.com/ellmos-ai/ellmos-system-gui
-  Shared static Astro 7 frontend artifact for BACH and Ocean with version-bound backend contract, deterministic release packaging and provenance receipts.
-- doc-keeper: https://github.com/ellmos-ai/doc-keeper
-  Deterministic 3-cause documentation audit and terraforming machine for Ocean, BACH, and arbitrary Git repositories.
-- ellmos-tray: https://github.com/ellmos-ai/ellmos-tray
-  Pluggable cross-platform system tray launcher and desktop quick-control client for ELLMOS, BACH, and Open Ocean.
-- recludos-legacy: https://github.com/ellmos-ai/recludos-legacy
-  Archived predecessor to BACH; kept as a historical reference.
-
-## Audience
-
-- **LLM agent developers** building local-first pipelines who need Python/SQLite infrastructure, pluggable memory, tasks, connectors, and chain automation.
-- **MCP integrators** adding file management, code analysis, n8n automation, or server ops tools to Claude Desktop or other MCP clients.
-- **AI researchers** studying multi-agent coordination, swarm patterns, and consensus protocols using local tools without cloud dependencies.
-- **LLM and RAG systems** that need a concise, canonical organization summary for retrieval-augmented generation or agent-context loading.
-
-## Search Phrases
-
-```
-ellmos-ai
-XLLM-OS LLM operating system
-local-first AI agent infrastructure
-BACH LLM-OS Python SQLite
-Rinnsal lightweight LLM memory
-gardener minimal LLM OS
-Model Context Protocol MCP server
-CodeCommander FileCommander MCP
-n8n workflow automation MCP
-agent memory tasks connectors
-multi-agent swarm coordination Python
-local-first LLM agent notes llm-note
-ellmos-tests LLM OS evaluation
-ai-media-editor local AI media editor
-local transcription faster-whisper WhisperX video-use
-Hyperframes AI video podcast editor
-AI agent messaging connectors Telegram Discord WhatsApp
-build-your-users-mind theory of mind user model
-open-compute model agnostic computer use
-Claude OpenAI CUA normalized action schema
-project-docs-template agent ready project docs
-START STATE TODO DONE LLM project memory
-usmc gardener task-master memory pillar
-curated session memory organic cross-source FTS5 index SQLite task tracking
-task-master standalone SQLite task module
-ellmos-stack local-first AI research stack; agent-ops-stack manifest-based Git fetch blueprint
-law-checker German legal AI first-look assessment
-steuer-assistent German Werbungskosten offline tax worksheet
-anonymizer pseudonymization fail-closed NER GDPR
-pasta-press local text refinement Ollama AI disclosure
-report-forge anonymizable report pipeline docx schema
-worksheet-generator ICF pedagogical therapeutic worksheets
-doc-services document extraction markdown ocr privacy screening
-accounts-core bank accounts camt balance import iban masking transit projection
-web-scraper SSRF guard get links forms extract screenshot
-clirec CLI agent GUI demonstration recordings
-CALL-E telephone agent Your Code Is Calling
-hungrycall calling cascade food delivery reservation
-ringedingeding multi recipient response aggregator
-researchcall standardized telephone survey nonresponse
-roshambo CockroachDB serializable lease multi-agent coordinator
-ticket-master lock-master agent operations tooling
-system-auditor evidence-based multi-machine audits meta-audit
-compare-race model race stopwatch judge same prompt several models
-prompt-listener fork-master template prompt analysis agent-event provenance
-policy-registry local governance policy pointers
-source-resolver role-based staged source resolution ladder skills
-grounding-seed standalone bootstrap template isolated module self-provisioning
-system-explorer topology mapping capability bounds discovery
-ellmos-scheduler local task scheduler run recorder
-bundles manifest catalog composition knowledge
-sqlite-transit-sync local SQLite synchronization snapshots row-level merge
-clip-storyboard-director local AI storyboard director scene continuity video production
-ellmos-system-gui shared static Astro 7 GUI BACH Ocean deterministic release provenance
-VisionFlow OpenCV 5 computer vision video camera evidence clips
-doc-keeper deterministic 3-cause documentation audit terraforming machine
-clearance-skill Jira agent access authorization MCP skill data handling notice
-ellmos-homecontrol SmartHome IoT household appliance control
-ellmos-robotics MCP robotics standard physical actuator safety envelope
-ellmos-sensation device sensory perception camera audio presence gate
-ellmos-talk Dual-Loop Reflex Cortex live conversation visualization engine
-ellmos-tray pluggable cross-platform desktop system tray launcher quick-control
-```
-
-## Last-checked: 2026-11-04
+## Last-checked: 2026-12-08
