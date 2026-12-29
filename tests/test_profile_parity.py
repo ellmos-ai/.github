@@ -195,11 +195,10 @@ def test_utf8_encoding_and_umlauts():
 
 
 def test_security_policy_parity():
-    """Verify 48h Response SLA and official contacts in SECURITY.md."""
+    """Verify response goals and the contact address in SECURITY.md."""
     security_content = get_file_content("SECURITY.md")
     assert "48 hours" in security_content
-    assert "security@open-bricks.org" in security_content
-    assert "security@ellmos.ai" in security_content
+    assert "kontakt@lukas-geiger-ai.de" in security_content
     assert "Zero-Egress" in security_content
 
 
